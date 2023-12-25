@@ -102,7 +102,7 @@
     <dependencies>
         <dependency>
             <groupId>com.cyberglint</groupId>
-            <artifactId>coelectron-spring-cloud</artifactId>
+            <artifactId>coelectron-spring-boot</artifactId>
         </dependency>
         <dependency>
             <groupId>com.cyberglint.project</groupId>
