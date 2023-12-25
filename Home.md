@@ -9,7 +9,7 @@
 - SpringCloudAlibaba 2022.0.0.0
 
 ## 使用方法
-Demo项目
+### 示例项目结构
 ![image_1.png](https://github.com/CyberGlint/doc/blob/main/Writerside/images/image_1.png?raw=true)
 
 
